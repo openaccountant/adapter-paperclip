@@ -1,0 +1,50 @@
+{
+  "name": "@openaccountant/adapter-paperclip",
+  "version": "0.1.0",
+  "description": "Paperclip adapter for Open Accountant (Wilson) — your AI company's accountant",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./server": {
+      "import": "./dist/server/index.js",
+      "types": "./dist/server/index.d.ts"
+    },
+    "./ui-parser": {
+      "import": "./dist/ui-parser.js",
+      "types": "./dist/ui-parser.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "paperclip": {
+    "adapterUiParser": "1.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@paperclipai/adapter-utils": "^0.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/open-accountant/adapter-paperclip"
+  },
+  "keywords": [
+    "paperclip",
+    "adapter",
+    "open-accountant",
+    "wilson",
+    "ai-accountant",
+    "finance"
+  ]
+}
