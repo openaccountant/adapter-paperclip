@@ -29,7 +29,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@paperclipai/adapter-utils": "^0.1.0"
+    "@paperclipai/adapter-utils": "^2026.403.0"
   },
   "devDependencies": {
     "typescript": "^5.5.0"
