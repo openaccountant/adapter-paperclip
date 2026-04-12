@@ -15,6 +15,14 @@
     "./ui-parser": {
       "import": "./dist/ui-parser.js",
       "types": "./dist/ui-parser.d.ts"
+    },
+    "./plugin": {
+      "import": "./dist/plugin/worker.js",
+      "types": "./dist/plugin/worker.d.ts"
+    },
+    "./plugin/manifest": {
+      "import": "./dist/plugin/manifest.js",
+      "types": "./dist/plugin/manifest.d.ts"
     }
   },
   "files": [
@@ -41,10 +49,21 @@
   },
   "keywords": [
     "paperclip",
-    "adapter",
+    "paperclip-adapter",
+    "paperclip-plugin",
     "open-accountant",
     "wilson",
+    "ai-agent",
     "ai-accountant",
-    "finance"
+    "finance",
+    "bookkeeping",
+    "accounting",
+    "personal-finance",
+    "pnl",
+    "budget-tracking",
+    "tax-deductions",
+    "issue-automation",
+    "webhook",
+    "event-driven"
   ]
 }

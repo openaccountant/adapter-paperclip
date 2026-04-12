@@ -36,6 +36,36 @@ spending alerts, tax deduction management, savings rate analysis.
   "timeout": 120000
 }
 \`\`\`
+
+## Plugin: Issue-driven workflows
+
+This adapter also ships a plugin that triggers Wilson when Paperclip issue
+status changes. The plugin calls Wilson's local dashboard API
+(\`http://localhost:3141\`) instead of spawning a child process — no DB
+credentials leave the server.
+
+### Plugin config
+
+| Field | Type | Default | Description |
+|-------|------|---------|-------------|
+| \`dashboardUrl\` | string | \`"http://localhost:3141"\` | Wilson dashboard API URL |
+| \`apiToken\` | string | — | Bearer token for dashboard auth |
+| \`timeout\` | number | \`120000\` | Max wait for Wilson response |
+| \`triggers\` | array | — | Status transitions that trigger Wilson |
+
+### Trigger format
+
+\`\`\`json
+{
+  "to": "In Progress",
+  "from": "Backlog",
+  "promptTemplate": "Analyze: {{title}}\\n\\n{{description}}"
+}
+\`\`\`
+
+Template placeholders: \`{{title}}\`, \`{{description}}\`, \`{{labels}}\`.
 `;
 
 export { createServerAdapter } from "./server/index.js";
+export { setup as createPlugin } from "./plugin/worker.js";
+export { manifest as pluginManifest } from "./plugin/manifest.js";
